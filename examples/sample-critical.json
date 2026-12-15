@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "asset_groups": [
+    {
+      "id": "asset-group-1",
+      "criticality": "critical",
+      "segmentation_enforced": false,
+      "identity_tiering": false,
+      "shared_drive_scope_limited": false,
+      "backup_isolated_from_domain": false,
+      "edr_coverage_complete": false,
+      "sensitive_data_mapped": false,
+      "recovery_dependencies_mapped": false,
+      "impact_review_recent": false
+    },
+    {
+      "id": "asset-group-2",
+      "criticality": "high",
+      "segmentation_enforced": false,
+      "identity_tiering": false,
+      "shared_drive_scope_limited": false,
+      "backup_isolated_from_domain": false,
+      "edr_coverage_complete": false,
+      "sensitive_data_mapped": false,
+      "recovery_dependencies_mapped": false,
+      "impact_review_recent": false
+    },
+    {
+      "id": "asset-group-3",
+      "criticality": "medium",
+      "segmentation_enforced": false,
+      "identity_tiering": false,
+      "shared_drive_scope_limited": false,
+      "backup_isolated_from_domain": false,
+      "edr_coverage_complete": false,
+      "sensitive_data_mapped": false,
+      "recovery_dependencies_mapped": false,
+      "impact_review_recent": false
+    }
+  ]
+}

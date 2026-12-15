@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,asset-group-1,identity_tiering,No identity tiering,One phished admin account reaches servers and backups alike.,Tier admin identities and block tier crossing at logon.,0.0,F,CRITICAL
+critical,asset-group-1,segmentation_enforced,Network segmentation not enforced,Flat networks let one host encrypt the whole estate.,Segment by function with deny-by-default east-west rules.,0.0,F,CRITICAL
+critical,asset-group-2,identity_tiering,No identity tiering,One phished admin account reaches servers and backups alike.,Tier admin identities and block tier crossing at logon.,0.0,F,CRITICAL
+critical,asset-group-2,segmentation_enforced,Network segmentation not enforced,Flat networks let one host encrypt the whole estate.,Segment by function with deny-by-default east-west rules.,0.0,F,CRITICAL
+critical,asset-group-3,identity_tiering,No identity tiering,One phished admin account reaches servers and backups alike.,Tier admin identities and block tier crossing at logon.,0.0,F,CRITICAL
+critical,asset-group-3,segmentation_enforced,Network segmentation not enforced,Flat networks let one host encrypt the whole estate.,Segment by function with deny-by-default east-west rules.,0.0,F,CRITICAL
+high,asset-group-1,backup_isolated_from_domain,Backups reachable from the domain,Domain-joined backup servers encrypt with everything else.,Isolate backup infrastructure from production identity.,0.0,F,CRITICAL
+high,asset-group-1,edr_coverage_complete,EDR coverage incomplete,Unmonitored hosts are where encryption starts unnoticed.,Close EDR gaps and alert on agent tampering.,0.0,F,CRITICAL
+high,asset-group-1,shared_drive_scope_limited,Shared drives are estate-wide,Writable shares are the fastest encryption multiplier.,Scope shares to teams and make reference data read-only.,0.0,F,CRITICAL
+high,asset-group-2,backup_isolated_from_domain,Backups reachable from the domain,Domain-joined backup servers encrypt with everything else.,Isolate backup infrastructure from production identity.,0.0,F,CRITICAL
+high,asset-group-2,edr_coverage_complete,EDR coverage incomplete,Unmonitored hosts are where encryption starts unnoticed.,Close EDR gaps and alert on agent tampering.,0.0,F,CRITICAL
+high,asset-group-2,shared_drive_scope_limited,Shared drives are estate-wide,Writable shares are the fastest encryption multiplier.,Scope shares to teams and make reference data read-only.,0.0,F,CRITICAL
+high,asset-group-3,backup_isolated_from_domain,Backups reachable from the domain,Domain-joined backup servers encrypt with everything else.,Isolate backup infrastructure from production identity.,0.0,F,CRITICAL
+high,asset-group-3,edr_coverage_complete,EDR coverage incomplete,Unmonitored hosts are where encryption starts unnoticed.,Close EDR gaps and alert on agent tampering.,0.0,F,CRITICAL
+high,asset-group-3,shared_drive_scope_limited,Shared drives are estate-wide,Writable shares are the fastest encryption multiplier.,Scope shares to teams and make reference data read-only.,0.0,F,CRITICAL
+medium,asset-group-1,recovery_dependencies_mapped,Recovery dependencies not mapped,Restoring out of order wastes the recovery window.,"Map identity, network and application recovery order.",0.0,F,CRITICAL
+medium,asset-group-1,sensitive_data_mapped,Sensitive data not mapped,Double-extortion impact cannot be estimated without a data map.,Map sensitive data stores and their owners.,0.0,F,CRITICAL
+medium,asset-group-2,recovery_dependencies_mapped,Recovery dependencies not mapped,Restoring out of order wastes the recovery window.,"Map identity, network and application recovery order.",0.0,F,CRITICAL
+medium,asset-group-2,sensitive_data_mapped,Sensitive data not mapped,Double-extortion impact cannot be estimated without a data map.,Map sensitive data stores and their owners.,0.0,F,CRITICAL
+medium,asset-group-3,recovery_dependencies_mapped,Recovery dependencies not mapped,Restoring out of order wastes the recovery window.,"Map identity, network and application recovery order.",0.0,F,CRITICAL
+medium,asset-group-3,sensitive_data_mapped,Sensitive data not mapped,Double-extortion impact cannot be estimated without a data map.,Map sensitive data stores and their owners.,0.0,F,CRITICAL
+low,asset-group-1,impact_review_recent,Impact estimate not reviewed recently,Stale estimates mislead insurance and board decisions.,Review the estimate after major estate changes.,0.0,F,CRITICAL
+low,asset-group-2,impact_review_recent,Impact estimate not reviewed recently,Stale estimates mislead insurance and board decisions.,Review the estimate after major estate changes.,0.0,F,CRITICAL
+low,asset-group-3,impact_review_recent,Impact estimate not reviewed recently,Stale estimates mislead insurance and board decisions.,Review the estimate after major estate changes.,0.0,F,CRITICAL

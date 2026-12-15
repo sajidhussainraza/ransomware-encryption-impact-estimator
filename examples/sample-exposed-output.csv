@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,asset-group-1,segmentation_enforced,Network segmentation not enforced,Flat networks let one host encrypt the whole estate.,Segment by function with deny-by-default east-west rules.,48.5,D,UNGUARDED
+critical,asset-group-2,identity_tiering,No identity tiering,One phished admin account reaches servers and backups alike.,Tier admin identities and block tier crossing at logon.,48.5,D,UNGUARDED
+critical,asset-group-3,segmentation_enforced,Network segmentation not enforced,Flat networks let one host encrypt the whole estate.,Segment by function with deny-by-default east-west rules.,48.5,D,UNGUARDED
+high,asset-group-1,edr_coverage_complete,EDR coverage incomplete,Unmonitored hosts are where encryption starts unnoticed.,Close EDR gaps and alert on agent tampering.,48.5,D,UNGUARDED
+high,asset-group-1,shared_drive_scope_limited,Shared drives are estate-wide,Writable shares are the fastest encryption multiplier.,Scope shares to teams and make reference data read-only.,48.5,D,UNGUARDED
+high,asset-group-2,backup_isolated_from_domain,Backups reachable from the domain,Domain-joined backup servers encrypt with everything else.,Isolate backup infrastructure from production identity.,48.5,D,UNGUARDED
+high,asset-group-3,edr_coverage_complete,EDR coverage incomplete,Unmonitored hosts are where encryption starts unnoticed.,Close EDR gaps and alert on agent tampering.,48.5,D,UNGUARDED
+high,asset-group-3,shared_drive_scope_limited,Shared drives are estate-wide,Writable shares are the fastest encryption multiplier.,Scope shares to teams and make reference data read-only.,48.5,D,UNGUARDED
+medium,asset-group-1,recovery_dependencies_mapped,Recovery dependencies not mapped,Restoring out of order wastes the recovery window.,"Map identity, network and application recovery order.",48.5,D,UNGUARDED
+medium,asset-group-2,sensitive_data_mapped,Sensitive data not mapped,Double-extortion impact cannot be estimated without a data map.,Map sensitive data stores and their owners.,48.5,D,UNGUARDED
+medium,asset-group-3,recovery_dependencies_mapped,Recovery dependencies not mapped,Restoring out of order wastes the recovery window.,"Map identity, network and application recovery order.",48.5,D,UNGUARDED
+low,asset-group-2,impact_review_recent,Impact estimate not reviewed recently,Stale estimates mislead insurance and board decisions.,Review the estimate after major estate changes.,48.5,D,UNGUARDED

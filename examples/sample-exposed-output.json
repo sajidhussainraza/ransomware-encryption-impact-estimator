@@ -1,0 +1,125 @@
+{
+  "tool": "ransomware-encryption-impact-estimator",
+  "version": "1.0.0",
+  "title": "Ransomware Encryption Impact Estimator",
+  "organization": "Example Organization",
+  "score": 48.5,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "asset-group-1",
+      "score": 46.0,
+      "label": "critical"
+    },
+    {
+      "id": "asset-group-2",
+      "score": 54.0,
+      "label": "high"
+    },
+    {
+      "id": "asset-group-3",
+      "score": 46.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "asset-group-1",
+      "id": "segmentation_enforced",
+      "title": "Network segmentation not enforced",
+      "detail": "Flat networks let one host encrypt the whole estate.",
+      "fix": "Segment by function with deny-by-default east-west rules."
+    },
+    {
+      "severity": "critical",
+      "subject": "asset-group-2",
+      "id": "identity_tiering",
+      "title": "No identity tiering",
+      "detail": "One phished admin account reaches servers and backups alike.",
+      "fix": "Tier admin identities and block tier crossing at logon."
+    },
+    {
+      "severity": "critical",
+      "subject": "asset-group-3",
+      "id": "segmentation_enforced",
+      "title": "Network segmentation not enforced",
+      "detail": "Flat networks let one host encrypt the whole estate.",
+      "fix": "Segment by function with deny-by-default east-west rules."
+    },
+    {
+      "severity": "high",
+      "subject": "asset-group-1",
+      "id": "edr_coverage_complete",
+      "title": "EDR coverage incomplete",
+      "detail": "Unmonitored hosts are where encryption starts unnoticed.",
+      "fix": "Close EDR gaps and alert on agent tampering."
+    },
+    {
+      "severity": "high",
+      "subject": "asset-group-1",
+      "id": "shared_drive_scope_limited",
+      "title": "Shared drives are estate-wide",
+      "detail": "Writable shares are the fastest encryption multiplier.",
+      "fix": "Scope shares to teams and make reference data read-only."
+    },
+    {
+      "severity": "high",
+      "subject": "asset-group-2",
+      "id": "backup_isolated_from_domain",
+      "title": "Backups reachable from the domain",
+      "detail": "Domain-joined backup servers encrypt with everything else.",
+      "fix": "Isolate backup infrastructure from production identity."
+    },
+    {
+      "severity": "high",
+      "subject": "asset-group-3",
+      "id": "edr_coverage_complete",
+      "title": "EDR coverage incomplete",
+      "detail": "Unmonitored hosts are where encryption starts unnoticed.",
+      "fix": "Close EDR gaps and alert on agent tampering."
+    },
+    {
+      "severity": "high",
+      "subject": "asset-group-3",
+      "id": "shared_drive_scope_limited",
+      "title": "Shared drives are estate-wide",
+      "detail": "Writable shares are the fastest encryption multiplier.",
+      "fix": "Scope shares to teams and make reference data read-only."
+    },
+    {
+      "severity": "medium",
+      "subject": "asset-group-1",
+      "id": "recovery_dependencies_mapped",
+      "title": "Recovery dependencies not mapped",
+      "detail": "Restoring out of order wastes the recovery window.",
+      "fix": "Map identity, network and application recovery order."
+    },
+    {
+      "severity": "medium",
+      "subject": "asset-group-2",
+      "id": "sensitive_data_mapped",
+      "title": "Sensitive data not mapped",
+      "detail": "Double-extortion impact cannot be estimated without a data map.",
+      "fix": "Map sensitive data stores and their owners."
+    },
+    {
+      "severity": "medium",
+      "subject": "asset-group-3",
+      "id": "recovery_dependencies_mapped",
+      "title": "Recovery dependencies not mapped",
+      "detail": "Restoring out of order wastes the recovery window.",
+      "fix": "Map identity, network and application recovery order."
+    },
+    {
+      "severity": "low",
+      "subject": "asset-group-2",
+      "id": "impact_review_recent",
+      "title": "Impact estimate not reviewed recently",
+      "detail": "Stale estimates mislead insurance and board decisions.",
+      "fix": "Review the estimate after major estate changes."
+    }
+  ]
+}

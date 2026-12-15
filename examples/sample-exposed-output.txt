@@ -1,0 +1,50 @@
+Ransomware Encryption Impact Estimator
+======================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - asset-group-1: 46.0/100 (critical)
+  - asset-group-2: 54.0/100 (high)
+  - asset-group-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] asset-group-1: Network segmentation not enforced
+  Flat networks let one host encrypt the whole estate.
+  Fix: Segment by function with deny-by-default east-west rules.
+[CRITICAL] asset-group-2: No identity tiering
+  One phished admin account reaches servers and backups alike.
+  Fix: Tier admin identities and block tier crossing at logon.
+[CRITICAL] asset-group-3: Network segmentation not enforced
+  Flat networks let one host encrypt the whole estate.
+  Fix: Segment by function with deny-by-default east-west rules.
+[HIGH] asset-group-1: EDR coverage incomplete
+  Unmonitored hosts are where encryption starts unnoticed.
+  Fix: Close EDR gaps and alert on agent tampering.
+[HIGH] asset-group-1: Shared drives are estate-wide
+  Writable shares are the fastest encryption multiplier.
+  Fix: Scope shares to teams and make reference data read-only.
+[HIGH] asset-group-2: Backups reachable from the domain
+  Domain-joined backup servers encrypt with everything else.
+  Fix: Isolate backup infrastructure from production identity.
+[HIGH] asset-group-3: EDR coverage incomplete
+  Unmonitored hosts are where encryption starts unnoticed.
+  Fix: Close EDR gaps and alert on agent tampering.
+[HIGH] asset-group-3: Shared drives are estate-wide
+  Writable shares are the fastest encryption multiplier.
+  Fix: Scope shares to teams and make reference data read-only.
+[MEDIUM] asset-group-1: Recovery dependencies not mapped
+  Restoring out of order wastes the recovery window.
+  Fix: Map identity, network and application recovery order.
+[MEDIUM] asset-group-2: Sensitive data not mapped
+  Double-extortion impact cannot be estimated without a data map.
+  Fix: Map sensitive data stores and their owners.
+[MEDIUM] asset-group-3: Recovery dependencies not mapped
+  Restoring out of order wastes the recovery window.
+  Fix: Map identity, network and application recovery order.
+[LOW] asset-group-2: Impact estimate not reviewed recently
+  Stale estimates mislead insurance and board decisions.
+  Fix: Review the estimate after major estate changes.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
